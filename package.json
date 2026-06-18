@@ -1,0 +1,16 @@
+{
+  "name": "yanzike-tech-password-eco-tea-garden",
+  "version": "1.0.0",
+  "description": "任务二：科技密码——生态茶园交互式网页作业",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
